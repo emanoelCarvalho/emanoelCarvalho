@@ -1,23 +1,36 @@
 # Emanoel Carvalho
 **Building scalable systems, reliable APIs, and high-performance applications.**
 
-Full Stack Engineer with a strong focus on **software architecture, cloud-native development, and system scalability**. I design and deliver **production-grade solutions** that balance performance, maintainability, and real-world usability.
+Full Stack Engineer (4 years) focused on **backend, payments and production reliability**. I work mostly with **Node.js, NestJS and TypeScript** on AWS and GCP, and I care about the whole path: design, tests, deploy, observability and what happens after the release.
 
 ---
 
-## 💡 Beyond the Code: Open Source
-Beyond my professional projects, I dedicate time to **Open Source Engineering**. I believe that contributing to the community is the best way to exercise creativity and drive social progress through technology.
-- **Creative Problem Solving:** Applying architectural patterns to diverse community-driven projects.
-- **Global Collaboration:** Contributing to the tools that the industry relies on every day.
-- **Continuous Learning:** Refining my craft by interacting with different codebases and perspectives.
+## Highlights
+- **Payments:** led a payment gateway migration (Getnet → Vindi) while keeping billing flows running.
+- **Reliability:** own deployment flows with CI quality gates to avoid downtime; tuned observability and alerting (Grafana, Prometheus, ELK).
+- **Performance:** cut processing time of complex database queries by up to 70%.
+- **Modernization:** led a full frontend migration from JavaScript/JSX to TypeScript/TSX on a smart irrigation (agritech) platform.
+- **AI-assisted engineering:** introduced a new way of using AI tools in the development workflow.
+- **Research & teaching:** ML, NLP and information retrieval research; software development instructor and mentor.
+
+---
+
+## Featured Projects
+| Project | What it shows |
+|---|---|
+| [scaFolderCli](https://github.com/emanoelCarvalho/scaFolderCli) | Opinionated scaffolder for NestJS, Express, Next.js and SvelteKit, with security defaults, ADRs and AI-ready docs |
+| [ec2-restart](https://github.com/emanoelCarvalho/ec2-restart) | Internal-tool style web panel to safely restart EC2 instances |
+| [cache-proxy-cli](https://github.com/emanoelCarvalho/cache-proxy-cli) | CLI caching proxy server for HTTP requests |
+| [sample-loadbalancer-with-node](https://github.com/emanoelCarvalho/sample-loadbalancer-with-node) | Nginx load balancer in front of Node.js containers with Redis |
+| [passForge](https://github.com/emanoelCarvalho/passForge) | Express API for secure password and JWT secret generation |
 
 ---
 
 ## Core Expertise
 
-**Backend Engineering:** Node.js, NestJS, Scalable API Design, PostgreSQL, Docker.  
-**Frontend & Mobile:** Vue.js, React, React Native, Expo, Svelte.  
-**Infrastructure:** AWS, GCP, Linux, CI/CD, Observability (Grafana/Prometheus).  
+**Backend Engineering:** Node.js, NestJS, Express, TypeScript, REST APIs, microservices, PostgreSQL, Redis, Docker.  
+**Frontend & Mobile:** React, Next.js, Vue.js, React Native, Expo, Svelte.  
+**Infrastructure:** AWS (EC2, ALB, Route 53), GCP, Kubernetes, Linux, CI/CD, Observability (Grafana/Prometheus/ELK).  
 
 ---
 
